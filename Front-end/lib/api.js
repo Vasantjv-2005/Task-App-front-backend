@@ -15,9 +15,7 @@ export const login = (data) =>
   });
 
 export const getTasks = (token) =>
-  fetch(`${BASE_URL}/tasks`, {
-    headers: { Authorization: token },
-  });
+  fetch(`${BASE_URL}/tasks`);
 
 export const addTask = (token, title) =>
   fetch(`${BASE_URL}/tasks`, {
